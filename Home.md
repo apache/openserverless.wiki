@@ -2,8 +2,10 @@
 
 # Current
 
+```
 curl -sL n7s.co/get-ops | bash
 powershell -e" irm n7s.co/get-ops-exe | iex"
+```
 
 installs ops binary
 
