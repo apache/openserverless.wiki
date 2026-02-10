@@ -1,6 +1,6 @@
 # Welcome to the openserverless wiki!
 
-Goal:
+Goal for the release
 
 ```
 git clone https://github.com/apache/openserverless --recurse-submodules
@@ -17,5 +17,5 @@ TODO LIST for Release
 - [ ] rebuild the runtimes locally (done by Bruno) on Docker
 - [ ] rebuild invoker and controller locally (done by FranzTT) Docker
 - [ ] export images
-- [ [ a build script to compile everything
+- [ ] a build script to compile everything
 
