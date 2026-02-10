@@ -32,5 +32,6 @@ TODO LIST for Release
 - [ ] export images
 [faccio vedere]
 - [ ] a build script to compile everything
+- [ ] patchare lo standalone
 
 
