@@ -27,11 +27,14 @@ TODO LIST for Release
 [link to PR]
 - [ ] rebuild the runtimes locally (done by Bruno) on Docker
 [link runtime]
-- [ ] rebuild invoker and controller locally (done by FranzTT) Docker
+- [ ] rebuild invoker and controller locally (done by FranzTT) Docker using v2
 [link FranzBuid]
 - [ ] export images
 [faccio vedere]
 - [ ] a build script to compile everything
-- [ ] patchare lo standalone
+- [ ] patchare the standalone (if needed)
+- [ ] embedded devcontainer (ask the image to ASF)
+- [ ] image builder (Bruno)
+
 
 
