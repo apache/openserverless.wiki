@@ -1,6 +1,15 @@
 # Welcome to the openserverless wiki!
 
-Goal for the release
+# Current
+
+curl -sL n7s.co/get-ops | bash
+powershell -e" irm n7s.co/get-ops-exe | iex"
+
+installs ops binary
+
+
+
+# Goal for the release
 
 ```
 git clone https://github.com/apache/openserverless --recurse-submodules
@@ -8,6 +17,8 @@ cd openserverless
 task build # build ops and images
 ./ops setup mini
 ```
+
+
 
 That's it
 
