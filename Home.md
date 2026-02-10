@@ -1,15 +1,15 @@
 # Welcome to the openserverless wiki!
 
-# Current
+# Current (not suitable)
 
 ```
 curl -sL n7s.co/get-ops | bash
 powershell -e" irm n7s.co/get-ops-exe | iex"
 ```
 
-installs ops binary
-
-
+- installs ops binary
+- ops -t download tasks
+- ops setup mini downlooad images
 
 # Goal for the release
 
@@ -19,16 +19,18 @@ cd openserverless
 task build # build ops and images
 ./ops setup mini
 ```
-
-
-
 That's it
 
 TODO LIST for Release
 
 - [ ] fix openserverless-cli to embed the task (avoiding it download tasks from internet)
+[link to PR]
 - [ ] rebuild the runtimes locally (done by Bruno) on Docker
+[link runtime]
 - [ ] rebuild invoker and controller locally (done by FranzTT) Docker
+[link FranzBuid]
 - [ ] export images
+[faccio vedere]
 - [ ] a build script to compile everything
+
 
