@@ -37,4 +37,12 @@ TODO LIST for Release
 - [ ] image builder (Bruno)
 
 
+RoadMap
+
+1. build ops with 2.0 images and collect all of them
+2. fix a ops embeded task
+3. rebuilder runtime
+4. devcontanier & builder
+5. buid script & image loader to release
+
 
